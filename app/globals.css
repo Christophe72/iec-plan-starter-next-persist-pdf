@@ -1,0 +1,16 @@
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:Inter, system-ui, Arial, sans-serif}
+:root{--bg:#0b1220;--panel:#0f172a;--muted:#94a3b8;--text:#e5e7eb;--line:#475569}
+.wrapper{display:grid;grid-template-columns:300px 1fr;gap:12px;min-height:100vh;background:var(--bg);color:var(--text)}
+.sidebar{background:var(--panel);padding:12px;border-right:1px solid var(--line)}
+.main{padding:12px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#111827;color:#e5e7eb;cursor:pointer}
+.btn:active{transform:translateY(1px)}
+.legend-item{display:flex;align-items:center;justify-content:space-between;padding:6px 8px;margin-bottom:6px;border:1px solid var(--line);border-radius:8px}
+.grid{background:repeating-linear-gradient(0deg, transparent, transparent 9mm, rgba(148,163,184,.2) 9mm, rgba(148,163,184,.2) 9.2mm),
+      repeating-linear-gradient(90deg, transparent, transparent 9mm, rgba(148,163,184,.2) 9mm, rgba(148,163,184,.2) 9.2mm);
+  border:1px solid var(--line);border-radius:8px}
+.badge{font-size:12px;padding:2px 6px;border:1px solid var(--line);border-radius:999px;color:#e2e8f0;background:#0b1220}
+.note{color:var(--muted);font-size:12px}
+svg text{user-select:none}
+input,select{background:#0b1220;color:#e5e7eb;border:1px solid var(--line);border-radius:6px;padding:6px}
+hr{border-color:var(--line)}
